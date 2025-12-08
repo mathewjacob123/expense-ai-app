@@ -11,6 +11,7 @@ type Config struct {
     MongoURI string
     MongoDB  string
     Port     string
+    JWTSecret string
 }
 
 func LoadConfig() *Config {
@@ -23,5 +24,6 @@ func LoadConfig() *Config {
         MongoURI: os.Getenv("MONGO_URI"),
         MongoDB:  os.Getenv("MONGO_DB"),
         Port:     os.Getenv("PORT"),
+        JWTSecret: os.Getenv("JWT_SECRET"),
     }
 }
